@@ -50,11 +50,11 @@ const USERS = [
     barColor: "bg-blue-500", 
     bgColor: "bg-blue-100 dark:bg-blue-900" 
   },
-  { 
-    name: "유진", 
-    color: "text-pink-800 dark:text-pink-200", 
-    barColor: "bg-pink-500", 
-    bgColor: "bg-pink-100 dark:bg-pink-900" 
+  {
+    name: "소연",
+    color: "text-pink-800 dark:text-pink-200",
+    barColor: "bg-pink-500",
+    bgColor: "bg-pink-100 dark:bg-pink-900"
   },
 ];
 
